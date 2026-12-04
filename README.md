@@ -49,6 +49,14 @@ python3 main.py
 It writes the story exactly to `/output/entry.txt` (creating `/output`
 if needed). No network, no file reads, no randomness, no secrets.
 
+To validate the story without writing anything:
+
+```sh
+python3 main.py --check
+```
+
+which prints `story OK: 503 characters, 503 bytes (UTF-8), within 1-1000 limit`.
+
 ## Limits and honest caveats
 
 - The story is deliberately short (503 of the allowed 1000
